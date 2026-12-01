@@ -12,12 +12,5 @@
     "location": "Room 101",
     "description": "HP Monitor",
     "owner": "admin@example.com"
-  },
-  {
-    "id": "lt-chromium",
-    "name": "Laptop-chromium",
-    "location": "Room 101",
-    "description": "Dell Laptop",
-    "owner": "admin@example.com"
   }
 ]
