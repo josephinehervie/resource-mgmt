@@ -4,13 +4,13 @@ function deleteResource(id) {
     if (!confirm("Are you sure you want to delete this resource?")) {
         return; // Exit function if user cancels
     }
-// Configure request as DELETE to the delete-resource endpoint with the resource ID
+    // Configure request as DELETE to the delete-resource endpoint with the resource ID
     var request = new XMLHttpRequest();
     request.open("DELETE", "/delete-resource/" + id, true);
     request.setRequestHeader("Content-Type", "application/json");
     request.onload = function () {
         var response = JSON.parse(request.responseText); // Parse JSON response from
-        server
+
         if (request.status === 200) {
             alert(response.message); // If deletion was success, show a confirmation
             alert
